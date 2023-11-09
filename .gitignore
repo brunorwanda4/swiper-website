@@ -22,7 +22,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env.local
 .env.local.old
 .env.development.local
 .env.test.local
@@ -47,3 +46,4 @@ public/demos/**/*.html
 tsconfig.json
 
 public/sponsors-list.json
+config.bat
